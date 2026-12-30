@@ -6,3 +6,7 @@ __pycache__/
 *.log
 *.xlsx
 results*.json
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+buyer-leads.csv
