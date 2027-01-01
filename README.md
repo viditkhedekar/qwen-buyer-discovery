@@ -103,6 +103,10 @@ In the local pilot, Qwen identified these two equipment packages from a single b
 
 An unrelated printing-machine project surfaced in the same search and was rejected when the source did not support either equipment scope. The example shows how one investment can matter to two different sellers. It does not establish that a bid is open.
 
+## Ranking experiment
+
+The [Qwen 0.6B ranking experiment](experiments/ranking-v3/) compares a supervised adapter and an RL adapter on held-out candidate lists. It includes both checkpoints and the evaluation reports. The supervised checkpoint performed better on the fresh procurement holdout and the smaller announcement challenge. The discovery CLI continues to use Qwen3-4B Instruct.
+
 ## Project files
 
 - `qwen_discover.py` handles search planning, retrieval, evidence checks and the command-line interface.

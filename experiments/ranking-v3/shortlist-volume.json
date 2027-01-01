@@ -1,0 +1,54 @@
+{
+  "supervised": {
+    "0.1": {
+      "shortlist": 13,
+      "useful": 12,
+      "precision": 0.9231,
+      "recall": 0.3
+    },
+    "0.25": {
+      "shortlist": 29,
+      "useful": 27,
+      "precision": 0.931,
+      "recall": 0.675
+    },
+    "0.5": {
+      "shortlist": 55,
+      "useful": 38,
+      "precision": 0.6909,
+      "recall": 0.95
+    },
+    "0.75": {
+      "shortlist": 82,
+      "useful": 40,
+      "precision": 0.4878,
+      "recall": 1.0
+    }
+  },
+  "rl": {
+    "0.1": {
+      "shortlist": 13,
+      "useful": 12,
+      "precision": 0.9231,
+      "recall": 0.3
+    },
+    "0.25": {
+      "shortlist": 29,
+      "useful": 26,
+      "precision": 0.8966,
+      "recall": 0.65
+    },
+    "0.5": {
+      "shortlist": 55,
+      "useful": 36,
+      "precision": 0.6545,
+      "recall": 0.9
+    },
+    "0.75": {
+      "shortlist": 82,
+      "useful": 40,
+      "precision": 0.4878,
+      "recall": 1.0
+    }
+  }
+}
