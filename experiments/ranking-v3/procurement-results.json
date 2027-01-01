@@ -1,0 +1,100 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "candidates": 77,
+      "published": 23,
+      "useful": 14,
+      "false_positives": 9,
+      "open": 14,
+      "total_open": 17,
+      "precision": 0.6087,
+      "recall": 0.4667
+    },
+    {
+      "epoch": 2,
+      "candidates": 77,
+      "published": 23,
+      "useful": 14,
+      "false_positives": 9,
+      "open": 14,
+      "total_open": 17,
+      "precision": 0.6087,
+      "recall": 0.4667
+    }
+  ],
+  "supervised_validation": {
+    "candidates": 77,
+    "published": 23,
+    "useful": 14,
+    "false_positives": 9,
+    "open": 12,
+    "total_open": 17,
+    "precision": 0.6087,
+    "recall": 0.4667
+  },
+  "supervised": {
+    "test": {
+      "candidates": 107,
+      "published": 30,
+      "useful": 16,
+      "false_positives": 14,
+      "open": 15,
+      "total_open": 20,
+      "precision": 0.5333,
+      "recall": 0.3902
+    },
+    "unseen": {
+      "candidates": 105,
+      "published": 29,
+      "useful": 27,
+      "false_positives": 2,
+      "open": 21,
+      "total_open": 25,
+      "precision": 0.931,
+      "recall": 0.675
+    },
+    "private_test": {
+      "candidates": 9,
+      "published": 3,
+      "useful": 1,
+      "false_positives": 2,
+      "open": 0,
+      "total_open": 0,
+      "precision": 0.3333,
+      "recall": 0.3333
+    }
+  },
+  "rl": {
+    "test": {
+      "candidates": 107,
+      "published": 30,
+      "useful": 17,
+      "false_positives": 13,
+      "open": 16,
+      "total_open": 20,
+      "precision": 0.5667,
+      "recall": 0.4146
+    },
+    "unseen": {
+      "candidates": 105,
+      "published": 29,
+      "useful": 26,
+      "false_positives": 3,
+      "open": 21,
+      "total_open": 25,
+      "precision": 0.8966,
+      "recall": 0.65
+    },
+    "private_test": {
+      "candidates": 9,
+      "published": 3,
+      "useful": 1,
+      "false_positives": 2,
+      "open": 0,
+      "total_open": 0,
+      "precision": 0.3333,
+      "recall": 0.3333
+    }
+  }
+}
